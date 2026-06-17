@@ -1,0 +1,653 @@
+================================================================================
+                    COMPLETE LMS PROJECT STRUCTURE
+================================================================================
+Generated: May 5, 2026
+
+================================================================================
+ROOT DIRECTORY
+================================================================================
+LMS/
+├── backend/
+├── frontend/
+└── frontend.zip
+
+================================================================================
+BACKEND FOLDER STRUCTURE
+================================================================================
+backend/
+├── .env
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── server.js
+├── seedDB.js
+├── testDB.js
+├── README.md
+├── logs/
+│   ├── access.log
+│   ├── combined.log
+│   └── error.log
+├── node_modules/
+├── src/
+│   ├── config/
+│   │   ├── cloudinary.js
+│   │   ├── email.js
+│   │   ├── mongodb.config.js
+│   │   ├── rateLimit.js
+│   │   ├── seed.js
+│   │   └── socket.js
+│   ├── controllers/
+│   │   ├── adminController.js
+│   │   ├── assignmentController.js
+│   │   ├── authController.js
+│   │   ├── courseController.js
+│   │   ├── progressController.js
+│   │   ├── quizController.js
+│   │   ├── userController.js
+│   │   └── index.js
+│   ├── docs/
+│   │   ├── api-docs.json
+│   │   └── postman-collection.json
+│   ├── logs/
+│   │   └── (empty)
+│   ├── middleware/
+│   │   ├── authMiddleware.js
+│   │   ├── errorMiddleware.js
+│   │   ├── loggingMiddleware.js
+│   │   ├── rateLimitMiddleware.js
+│   │   ├── uploadMiddleware.js
+│   │   ├── validationMiddleware.js
+│   │   └── index.js
+│   ├── models/
+│   │   ├── Assignment.js
+│   │   ├── Course.js
+│   │   ├── Enrollment.js
+│   │   ├── Notification.js
+│   │   ├── Progress.js
+│   │   ├── Quiz.js
+│   │   ├── User.js
+│   │   └── index.js
+│   ├── routes/
+│   │   ├── adminRoutes.js
+│   │   ├── assignmentRoutes.js
+│   │   ├── authRoutes.js
+│   │   ├── courseRoutes.js
+│   │   ├── progressRoutes.js
+│   │   ├── quizRoutes.js
+│   │   ├── userRoutes.js
+│   │   └── index.js
+│   ├── services/
+│   │   ├── analyticsService.js
+│   │   ├── captchaService.js
+│   │   ├── emailService.js
+│   │   ├── notificationService.js
+│   │   ├── progressService.js
+│   │   ├── tokenService.js
+│   │   └── index.js
+│   ├── sockets/
+│   │   ├── events.js
+│   │   └── index.js
+│   ├── utils/
+│   │   ├── AppError.js
+│   │   ├── catchAsync.js
+│   │   ├── constants.js
+│   │   ├── helpers.js
+│   │   └── validators.js
+│   └── validators/
+│       ├── assignmentValidator.js
+│       ├── authValidator.js
+│       ├── courseValidator.js
+│       ├── quizValidator.js
+│       └── userValidator.js
+└── uploads/
+    ├── assignments/
+    ├── avatars/
+    ├── thumbnails/
+    └── videos/
+
+================================================================================
+FRONTEND FOLDER STRUCTURE
+================================================================================
+frontend/
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vite.config.js
+├── README.md
+├── PROJECT_STRUCTURE.md
+├── IMPROVEMENTS_SUMMARY.md
+├── node_modules/
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+└── src/
+    ├── App.jsx
+    ├── main.jsx
+    ├── index.css
+    ├── assets/
+    │   ├── hero.png
+    │   ├── react.svg
+    │   └── vite.svg
+    ├── components/
+    │   ├── ThemeToggle.jsx
+    │   ├── VideoPlayer.jsx
+    │   ├── common/
+    │   │   ├── ErrorBoundary.jsx
+    │   │   ├── Footer.jsx
+    │   │   ├── Header.jsx
+    │   │   ├── Loading.jsx
+    │   │   └── Sidebar.jsx
+    │   ├── forms/
+    │   │   ├── LoginForm.jsx
+    │   │   └── RegisterForm.jsx
+    │   ├── layouts/
+    │   │   ├── AdminLayout.jsx
+    │   │   ├── InstructorLayout.jsx
+    │   │   └── StudentLayout.jsx
+    │   └── ui/
+    │       ├── Alert.jsx
+    │       ├── Badge.jsx
+    │       ├── Button.jsx
+    │       ├── Card.jsx
+    │       ├── Input.jsx
+    │       ├── Modal.jsx
+    │       ├── Tabs.jsx
+    │       └── VideoPlayer.jsx
+    ├── context/
+    │   ├── AuthContext.jsx
+    │   ├── auth/
+    │   │   └── (empty)
+    │   ├── socket/
+    │   │   └── (empty)
+    │   └── theme/
+    │       └── ThemeContext.jsx
+    ├── hooks/
+    │   ├── index.js
+    │   ├── useApi.js
+    │   ├── useAsync.js
+    │   └── useLocalStorage.js
+    ├── pages/
+    │   ├── LandingPage.jsx
+    │   ├── admin/
+    │   │   ├── Analytics.jsx
+    │   │   ├── Approvals.jsx
+    │   │   ├── Courses.jsx
+    │   │   ├── Dashboard.jsx
+    │   │   ├── Settings.jsx
+    │   │   └── Users.jsx
+    │   ├── auth/
+    │   │   ├── Login.jsx
+    │   │   └── Register.jsx
+    │   ├── common/
+    │   │   └── NotFound.jsx
+    │   ├── instructor/
+    │   │   ├── Attendance.jsx
+    │   │   ├── CreateCourse.jsx
+    │   │   ├── CreateQuiz.jsx
+    │   │   ├── Dashboard.jsx
+    │   │   ├── GradeAssignments.jsx
+    │   │   ├── InstructorCourses.jsx
+    │   │   ├── Profile.jsx
+    │   │   └── Students.jsx
+    │   └── student/
+    │       ├── Assignments.jsx
+    │       ├── CourseCatalog.jsx
+    │       ├── CourseDetail.jsx
+    │       ├── Courses.jsx
+    │       ├── Dashboard.jsx
+    │       ├── Profile.jsx
+    │       └── Quiz.jsx
+    ├── routes/
+    │   ├── index.jsx
+    │   ├── PrivateRoute.jsx
+    │   └── PublicRoute.jsx
+    ├── services/
+    │   ├── api.js
+    │   ├── api.service.js.js
+    │   ├── course.service.js
+    │   └── index.js
+    ├── styles/
+    │   └── App.css
+    └── utils/
+        ├── index.js
+        ├── constants/
+        │   ├── index.js
+        │   └── app.constants.js
+        └── helpers/
+            ├── index.js
+            ├── formatting.js
+            └── validation.js
+
+================================================================================
+FILE COUNT SUMMARY
+================================================================================
+
+BACKEND:
+├── Root Files: 7 (.env, .gitignore, package.json, package-lock.json, 
+│                server.js, seedDB.js, testDB.js, README.md)
+├── src/config/: 6 files
+├── src/controllers/: 8 files
+├── src/docs/: 2 files
+├── src/middleware/: 7 files
+├── src/models/: 8 files
+├── src/routes/: 8 files
+├── src/services/: 7 files
+├── src/sockets/: 2 files
+├── src/utils/: 5 files
+├── src/validators/: 5 files
+├── logs/: 3 files (access.log, combined.log, error.log)
+└── uploads/: 4 directories (assignments/, avatars/, thumbnails/, videos/)
+Total Backend Files: ~62+ files
+
+FRONTEND:
+├── Root Files: 8 (.gitignore, eslint.config.js, index.html, package.json,
+│               package-lock.json, postcss.config.js, tailwind.config.js, 
+│               vite.config.js, README.md, PROJECT_STRUCTURE.md, IMPROVEMENTS_SUMMARY.md)
+├── public/: 2 files (favicon.svg, icons.svg)
+├── src/: 2 files (App.jsx, main.jsx, index.css)
+├── src/assets/: 3 files
+├── src/components/common/: 5 files
+├── src/components/forms/: 2 files
+├── src/components/layouts/: 3 files
+├── src/components/ui/: 8 files
+├── src/components/: 2 files (ThemeToggle.jsx, VideoPlayer.jsx)
+├── src/context/: 1 file (AuthContext.jsx)
+├── src/context/theme/: 1 file (ThemeContext.jsx)
+├── src/hooks/: 4 files
+├── src/pages/admin/: 6 files
+├── src/pages/auth/: 2 files
+├── src/pages/common/: 1 file
+├── src/pages/instructor/: 8 files
+├── src/pages/student/: 7 files
+├── src/routes/: 3 files
+├── src/services/: 4 files
+├── src/styles/: 1 file
+├── src/utils/constants/: 2 files
+├── src/utils/helpers/: 3 files
+└── src/utils/: 1 file
+Total Frontend Files: ~78+ files
+
+TOTAL PROJECT FILES: ~140+ files
+
+================================================================================
+KEY DIRECTORIES AND THEIR PURPOSE
+================================================================================
+
+BACKEND STRUCTURE:
+
+1. config/ - Configuration files
+   - MongoDB connection configuration
+   - Cloudinary (image/video storage) setup
+   - Email service configuration
+   - Rate limiting configuration
+   - Socket.io configuration
+   - Database seeding script
+
+2. controllers/ - Business logic for handling requests
+   - Admin operations
+   - Assignment management
+   - Authentication
+   - Course management
+   - Progress tracking
+   - Quiz management
+   - User management
+
+3. docs/ - API documentation
+   - Swagger/OpenAPI documentation
+   - Postman collection for API testing
+
+4. middleware/ - Request/response processing
+   - Authentication middleware
+   - Error handling
+   - Logging
+   - Rate limiting
+   - File upload handling
+   - Data validation
+
+5. models/ - Database schemas (MongoDB)
+   - Assignment schema
+   - Course schema
+   - Enrollment records
+   - Notifications
+   - User progress tracking
+   - Quiz schema
+   - User accounts
+
+6. routes/ - API endpoints
+   - Admin routes
+   - Assignment routes
+   - Authentication routes
+   - Course routes
+   - Progress routes
+   - Quiz routes
+   - User routes
+
+7. services/ - Reusable business logic
+   - Analytics calculations
+   - CAPTCHA verification
+   - Email sending
+   - Notifications management
+   - Progress calculation
+   - JWT token management
+
+8. sockets/ - Real-time communication (WebSocket)
+   - Socket event handlers
+
+9. utils/ - Helper functions
+   - Custom error class
+   - Async error wrapper
+   - Application constants
+   - Helper functions
+   - Validators
+
+10. validators/ - Input validation schemas
+    - Assignment validation
+    - Authentication validation
+    - Course validation
+    - Quiz validation
+    - User validation
+
+11. uploads/ - File storage
+    - Assignments uploads
+    - User avatars
+    - Course thumbnails
+    - Video files
+
+12. logs/ - Application logs
+    - Access logs
+    - Combined logs
+    - Error logs
+
+---
+
+FRONTEND STRUCTURE:
+
+1. assets/ - Static assets
+   - Images
+   - Icons
+   - SVG files
+
+2. components/ - Reusable React components
+   - common/ - Shared components (Header, Footer, Sidebar, Loading, ErrorBoundary)
+   - forms/ - Form components (Login, Register)
+   - layouts/ - Page layouts (Admin, Instructor, Student)
+   - ui/ - UI components (Button, Input, Card, Modal, Tabs, Alert, Badge, VideoPlayer)
+
+3. context/ - React Context API state management
+   - AuthContext - Authentication state
+   - ThemeContext - Theme switching
+   - auth/ - Additional auth context (empty)
+   - socket/ - Socket.io context (empty)
+
+4. hooks/ - Custom React hooks
+   - useApi - API call wrapper
+   - useAsync - Async operations
+   - useLocalStorage - Local storage management
+
+5. pages/ - Page components (route views)
+   - admin/ - Admin dashboard pages (Analytics, Approvals, Courses, Dashboard, Settings, Users)
+   - auth/ - Authentication pages (Login, Register)
+   - common/ - Common pages (NotFound)
+   - instructor/ - Instructor pages (Dashboard, CreateCourse, CreateQuiz, Attendance, etc.)
+   - student/ - Student pages (Dashboard, Courses, Assignments, Quiz, etc.)
+   - LandingPage.jsx - Home/landing page
+
+6. routes/ - Routing configuration
+   - Route definitions
+   - Private/Public route guards
+
+7. services/ - API services and business logic
+   - API communication
+   - Course services
+   - API utilities
+
+8. styles/ - Global styles
+   - App-level CSS
+   - Tailwind integration
+
+9. utils/ - Helper utilities
+   - constants/ - Application constants
+   - helpers/ - Helper functions (formatting, validation)
+
+10. public/ - Static public files
+    - Favicon
+    - Icons
+
+================================================================================
+KEY FILE DESCRIPTIONS
+================================================================================
+
+BACKEND KEY FILES:
+
+1. server.js - Main Express server entry point
+2. seedDB.js - Database seeding script for initial data
+3. testDB.js - Database testing script
+4. .env - Environment variables (configuration)
+
+CONTROLLERS:
+- adminController.js - Admin user operations
+- authController.js - Login, registration, token management
+- userController.js - User profile, settings
+- courseController.js - Course CRUD and management
+- assignmentController.js - Assignment operations
+- quizController.js - Quiz operations and scoring
+- progressController.js - User progress tracking
+
+MIDDLEWARE:
+- authMiddleware.js - JWT authentication verification
+- errorMiddleware.js - Error handling
+- uploadMiddleware.js - Multer file upload configuration
+- rateLimitMiddleware.js - Request rate limiting
+- validationMiddleware.js - Request data validation
+
+MODELS:
+- User.js - User account schema
+- Course.js - Course information schema
+- Quiz.js - Quiz and questions schema
+- Assignment.js - Assignment schema
+- Progress.js - Student progress tracking
+- Enrollment.js - Course enrollment records
+- Notification.js - System notifications
+
+SERVICES:
+- authService/tokenService.js - JWT token creation/validation
+- emailService.js - Email notifications
+- progressService.js - Progress calculations
+- analyticsService.js - Dashboard analytics
+- notificationService.js - Notification management
+- captchaService.js - CAPTCHA validation
+
+---
+
+FRONTEND KEY FILES:
+
+1. App.jsx - Main React application component
+2. main.jsx - React DOM render entry point
+3. vite.config.js - Vite bundler configuration
+4. tailwind.config.js - Tailwind CSS configuration
+5. eslint.config.js - Code quality configuration
+
+PAGES:
+- admin/* - Admin dashboard pages
+- instructor/* - Instructor workspace pages
+- student/* - Student learning pages
+- auth/* - Login and registration pages
+
+COMPONENTS:
+- Header.jsx - Navigation header
+- Sidebar.jsx - Navigation sidebar
+- Footer.jsx - Page footer
+- VideoPlayer.jsx - Course video player
+- Forms - Authentication forms
+
+CONTEXT:
+- AuthContext.jsx - Global authentication state
+- ThemeContext.jsx - Dark/light theme state
+
+HOOKS:
+- useApi.js - HTTP request wrapper
+- useAsync.js - Async operation management
+- useLocalStorage.js - Browser storage management
+
+ROUTES:
+- index.jsx - Route definitions
+- PrivateRoute.jsx - Protected routes (authenticated users)
+- PublicRoute.jsx - Public routes (unauthenticated users)
+
+================================================================================
+TECHNOLOGY STACK
+================================================================================
+
+BACKEND:
+- Runtime: Node.js
+- Framework: Express.js
+- Database: MongoDB
+- Authentication: JWT (JSON Web Tokens)
+- File Storage: Cloudinary
+- Real-time: Socket.io
+- Email: Nodemailer or similar
+- Validation: Custom validators
+- Logging: Morgan
+- Security: Rate limiting
+
+FRONTEND:
+- Framework: React
+- Build Tool: Vite
+- Styling: Tailwind CSS + PostCSS
+- State Management: React Context API
+- Routing: React Router
+- HTTP Client: Axios or Fetch API
+- Real-time: Socket.io client
+- Code Quality: ESLint
+
+================================================================================
+ROUTES & API ENDPOINTS (Backend)
+================================================================================
+
+Authentication Routes (/api/auth):
+- POST /login
+- POST /register
+- POST /refresh-token
+- POST /logout
+
+User Routes (/api/users):
+- GET /profile
+- PUT /profile
+- GET /:userId
+- PUT /:userId
+
+Course Routes (/api/courses):
+- GET / (list all courses)
+- POST / (create course)
+- GET /:courseId
+- PUT /:courseId
+- DELETE /:courseId
+- POST /:courseId/enroll (student enrollment)
+
+Quiz Routes (/api/quizzes):
+- GET /
+- POST /
+- GET /:quizId
+- PUT /:quizId
+- DELETE /:quizId
+- POST /:quizId/submit (submit answers)
+
+Assignment Routes (/api/assignments):
+- GET /
+- POST /
+- GET /:assignmentId
+- PUT /:assignmentId
+- DELETE /:assignmentId
+- POST /:assignmentId/submit (student submission)
+- GET /:assignmentId/submissions (grading)
+
+Progress Routes (/api/progress):
+- GET /student/:studentId
+- GET /course/:courseId/progress
+
+Admin Routes (/api/admin):
+- GET /users
+- GET /courses
+- GET /analytics
+- PUT /settings
+
+================================================================================
+ROLE-BASED ACCESS CONTROL
+================================================================================
+
+STUDENT Role:
+- View courses
+- Enroll in courses
+- Complete quizzes
+- Submit assignments
+- View personal progress
+- View grades and feedback
+
+INSTRUCTOR Role:
+- Create and manage courses
+- Create and manage quizzes
+- Create and manage assignments
+- Grade student submissions
+- View student progress
+- Track attendance
+- View analytics
+
+ADMIN Role:
+- Manage all users
+- Approve/reject courses
+- View system analytics
+- Manage system settings
+- Access audit logs
+- Manage notifications
+
+================================================================================
+DATABASE COLLECTIONS (MongoDB)
+================================================================================
+
+1. users
+   - User account information
+   - Role (student, instructor, admin)
+   - Profile data
+   - Authentication credentials
+
+2. courses
+   - Course metadata
+   - Description, instructor, students
+   - Course content
+   - Course status
+
+3. quizzes
+   - Quiz questions and options
+   - Correct answers
+   - Scoring rules
+   - Associated course
+
+4. assignments
+   - Assignment details
+   - Due dates
+   - Grading rubric
+   - Associated course
+
+5. enrollments
+   - Student-course relationships
+   - Enrollment date
+   - Status
+
+6. progress
+   - Student progress per course
+   - Completed modules
+   - Quiz scores
+   - Assignment grades
+
+7. notifications
+   - System notifications
+   - User-specific messages
+   - Read/unread status
+
+================================================================================
+END OF PROJECT STRUCTURE DOCUMENTATION
+================================================================================

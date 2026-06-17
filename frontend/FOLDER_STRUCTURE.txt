@@ -1,0 +1,119 @@
+LMS Frontend Project Structure
+==============================
+
+Root Level Files:
+  - eslint.config.js
+  - IMPROVEMENTS_SUMMARY.md
+  - index.html
+  - package.json
+  - postcss.config.js
+  - PROJECT_STRUCTURE.md
+  - README.md
+  - tailwind.config.js
+  - vite.config.js
+
+Directories:
+├── public/
+│
+└── src/
+    ├── App.jsx
+    ├── index.css
+    ├── main.jsx
+    │
+    ├── assets/
+    │
+    ├── components/
+    │   ├── ThemeToggle.jsx
+    │   ├── VideoPlayer.jsx
+    │   ├── common/
+    │   │   ├── ErrorBoundary.jsx
+    │   │   ├── Footer.jsx
+    │   │   ├── Header.jsx
+    │   │   ├── Loading.jsx
+    │   │   └── Sidebar.jsx
+    │   ├── forms/
+    │   │   ├── LoginForm.jsx
+    │   │   └── RegisterForm.jsx
+    │   ├── layouts/
+    │   │   ├── AdminLayout.jsx
+    │   │   ├── InstructorLayout.jsx
+    │   │   └── StudentLayout.jsx
+    │   └── ui/
+    │       ├── Alert.jsx
+    │       ├── Badge.jsx
+    │       ├── Button.jsx
+    │       ├── Card.jsx
+    │       ├── Input.jsx
+    │       ├── Modal.jsx
+    │       ├── Tabs.jsx
+    │       └── VideoPlayer.jsx
+    │
+    ├── context/
+    │   ├── AuthContext.jsx
+    │   ├── auth/
+    │   ├── socket/
+    │   └── theme/
+    │       └── ThemeContext.jsx
+    │
+    ├── hooks/
+    │   ├── index.js
+    │   ├── useApi.js
+    │   ├── useAsync.js
+    │   └── useLocalStorage.js
+    │
+    ├── pages/
+    │   ├── LandingPage.jsx
+    │   ├── admin/
+    │   │   ├── Analytics.jsx
+    │   │   ├── Approvals.jsx
+    │   │   ├── Courses.jsx
+    │   │   ├── Dashboard.jsx
+    │   │   ├── Settings.jsx
+    │   │   └── Users.jsx
+    │   ├── auth/
+    │   │   ├── Login.jsx
+    │   │   └── Register.jsx
+    │   ├── common/
+    │   │   └── NotFound.jsx
+    │   ├── instructor/
+    │   │   ├── Attendance.jsx
+    │   │   ├── CreateCourse.jsx
+    │   │   ├── CreateQuiz.jsx
+    │   │   ├── Dashboard.jsx
+    │   │   ├── GradeAssignments.jsx
+    │   │   ├── InstructorCourses.jsx
+    │   │   ├── Profile.jsx
+    │   │   └── Students.jsx
+    │   └── student/
+    │       ├── Assignments.jsx
+    │       ├── CourseCatalog.jsx
+    │       ├── CourseDetail.jsx
+    │       ├── Courses.jsx
+    │       ├── Dashboard.jsx
+    │       ├── Profile.jsx
+    │       └── Quiz.jsx
+    │
+    ├── routes/
+    │   ├── index.jsx
+    │   ├── PrivateRoute.jsx
+    │   └── PublicRoute.jsx
+    │
+    ├── services/
+    │   ├── api.js
+    │   ├── api.service.js.js
+    │   ├── course.service.js
+    │   └── index.js
+    │
+    ├── styles/
+    │   └── App.css
+    │
+    └── utils/
+        ├── index.js
+        ├── constants/
+        │   ├── app.constants.js
+        │   └── index.js
+        └── helpers/
+            ├── formatting.js
+            ├── index.js
+            └── validation.js
+

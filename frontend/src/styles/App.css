@@ -1,0 +1,374 @@
+/* src/styles/App.css */
+
+/* Auth Container */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.auth-card {
+  max-width: 450px;
+  width: 100%;
+  background: white;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-logo {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 32px;
+}
+
+.auth-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #1a202c;
+}
+
+.auth-subtitle {
+  color: #718096;
+  font-size: 14px;
+}
+
+/* Demo Banner */
+.demo-banner {
+  background: #ebf8ff;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 25px;
+}
+
+.demo-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2c5282;
+  margin-bottom: 10px;
+}
+
+.demo-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  background: #e6fffa;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #234e52;
+}
+
+.demo-btn:hover {
+  background: #b2f5ea;
+}
+
+/* Error Message */
+.error-message {
+  background: #fed7d7;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 20px;
+  color: #c53030;
+  font-size: 14px;
+}
+
+/* Input Group */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 8px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.input-field:disabled {
+  background: #f7fafc;
+  cursor: not-allowed;
+}
+
+/* CAPTCHA */
+.captcha-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.captcha-refresh {
+  color: #667eea;
+  font-size: 13px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #4a5568;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #cbd5e0;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Auth Footer */
+.auth-footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.auth-footer a {
+  color: #667eea;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ========================================
+   DARK MODE STYLES
+   ======================================== */
+
+body.dark-mode {
+  background: #1a1a2e;
+  color: #e2e8f0;
+}
+
+body.dark-mode .card {
+  background: #16213e;
+  border-color: #0f3460;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .card:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .btn-secondary {
+  background: #0f3460;
+  color: #e2e8f0;
+}
+
+body.dark-mode .btn-secondary:hover {
+  background: #1a4a7a;
+}
+
+body.dark-mode .input-field {
+  background: #0f3460;
+  border-color: #1a4a7a;
+  color: #e2e8f0;
+}
+
+body.dark-mode .input-field:focus {
+  border-color: #667eea;
+}
+
+body.dark-mode .input-field::placeholder {
+  color: #718096;
+}
+
+body.dark-mode .input-label {
+  color: #cbd5e0;
+}
+
+body.dark-mode .auth-card {
+  background: #16213e;
+}
+
+body.dark-mode .auth-title,
+body.dark-mode .auth-header h1 {
+  color: #e2e8f0;
+}
+
+body.dark-mode .auth-subtitle {
+  color: #a0aec0;
+}
+
+body.dark-mode .demo-banner {
+  background: #0f3460;
+  border-color: #1a4a7a;
+}
+
+body.dark-mode .demo-title {
+  color: #90cdf4;
+}
+
+body.dark-mode .demo-btn {
+  background: #1a4a7a;
+  color: #bee3f8;
+}
+
+body.dark-mode .demo-btn:hover {
+  background: #2d6a9f;
+}
+
+body.dark-mode .error-message {
+  background: #742a2a;
+  color: #feb2b2;
+}
+
+body.dark-mode .stat-card,
+body.dark-mode .stats-grid > div {
+  background: #16213e;
+}
+
+body.dark-mode .course-card {
+  background: #16213e;
+}
+
+body.dark-mode .course-title {
+  color: #e2e8f0;
+}
+
+body.dark-mode .course-instructor {
+  color: #a0aec0;
+}
+
+body.dark-mode .menu-item {
+  color: #cbd5e0;
+}
+
+body.dark-mode .menu-item:hover {
+  background: #0f3460;
+}
+
+body.dark-mode .menu-item.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+body.dark-mode .sidebar {
+  background: #16213e;
+  border-right-color: #0f3460;
+}
+
+body.dark-mode .dashboard-header {
+  background: #0f3460;
+}
+
+body.dark-mode table thead {
+  background: #0f3460;
+}
+
+body.dark-mode table tbody tr:hover {
+  background: #0f3460;
+}
+
+body.dark-mode table td,
+body.dark-mode table th {
+  border-bottom-color: #1a4a7a;
+}
+
+body.dark-mode .progress-bar {
+  background: #0f3460;
+}
+
+body.dark-mode .modal-content {
+  background: #16213e;
+}
+
+body.dark-mode .close-btn {
+  color: #e2e8f0;
+}
+
+/* Scrollbar for dark mode */
+body.dark-mode ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+body.dark-mode ::-webkit-scrollbar-track {
+  background: #0f3460;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 4px;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: #764ba2;
+}
